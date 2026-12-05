@@ -5,7 +5,7 @@ const REVIEWED_PR_ACTIONS = new Set(["opened", "reopened", "ready_for_review"]);
 const REVIEWED_ISSUE_ACTIONS = new Set(["opened", "reopened"]);
 
 export default githubChannel({
-  botName: "z-bot-assistant",
+  botName: "z-bot-agent",
   credentials: connectGitHubCredentials("github/z-bot"),
 
   onPullRequest(ctx, pr) {
