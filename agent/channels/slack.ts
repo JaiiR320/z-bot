@@ -2,7 +2,7 @@ import { connectSlackCredentials } from "@vercel/connect/eve";
 import { slackChannel } from "eve/channels/slack";
 
 export default slackChannel({
-  credentials: connectSlackCredentials("slack/z-bot-slack"),
+  credentials: connectSlackCredentials("slack/z-bot"),
   async onMessage(ctx, message) {
     if (message.author?.isBot) return null;
 
